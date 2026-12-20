@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy Center — FitOFA &amp; CyberOFA Studios</title>
+  <meta name="description" content="Official Privacy Policy Hub for CyberOFA Studios and its mobile applications including FitOFA (BMI, Body Fat & Calorie Tracker)." />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests;" />
+  <link rel="icon" type="image/svg+xml" href="../assets/cyberofa-logo.svg" />
+  <link rel="canonical" href="https://cyberofastudios.github.io/privacy-policy/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-base: #08080a;
+      --bg-surface: #101116;
+      --bg-elevated: #171922;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-accent: rgba(212, 255, 51, 0.45);
+      --text-primary: #f4f4f0;
+      --text-secondary: #a1a1aa;
+      --text-muted: #63636e;
+      --accent-volt: #d4ff33;
+      --font-display: 'Outfit', sans-serif;
+      --font-sans: 'Plus Jakarta Sans', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      min-height: 100vh;
+      padding: 32px 20px 72px;
+    }
+
+    .shell {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 36px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text-primary);
+      text-decoration: none;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      border-radius: 100px;
+      transition: all 0.2s ease;
+    }
+
+    .back-link:hover {
+      border-color: var(--accent-volt);
+      color: var(--accent-volt);
+    }
+
+    .app-selector-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      padding: 8px;
+      border-radius: 14px;
+    }
+
+    .tab-btn {
+      flex: 1;
+      min-width: 210px;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .tab-btn.active {
+      background: var(--bg-elevated);
+      border-color: var(--border-accent);
+      color: var(--text-primary);
+    }
+
+    .tab-btn.active span {
+      color: var(--accent-volt);
+    }
+
+    .policy-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 40px;
+      display: none;
+    }
+
+    .policy-card.active {
+      display: block;
+    }
+
+    .badge {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: #08080a;
+      background: var(--accent-volt);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 3.5vw, 2.35rem);
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+
+    .meta {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      color: var(--text-primary);
+      margin: 26px 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "//";
+      font-family: var(--font-mono);
+      color: var(--accent-volt);
+      font-size: 0.9rem;
+    }
+
+    p, ul {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      margin-bottom: 14px;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li strong {
+      color: var(--text-primary);
+    }
+
+    @media (max-width: 640px) {
+      .policy-card {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a href="https://cyberofastudios.github.io/" class="back-link">
+        ← CyberOFA Studios Ana Sayfa / Home
+      </a>
+      <div style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted);">
+        LEGAL & PRIVACY HUB // MULTI-APP
+      </div>
+    </header>
+
+    <!-- MULTI-APP SELECTOR -->
+    <div class="app-selector-bar" role="tablist">
+      <button type="button" class="tab-btn active" id="tab-bmi" role="tab" aria-selected="true" aria-controls="panel-bmi" data-policy="bmi">
+        FitOFA
+        <span>APP #01 // Multi-Profile, VKİ, Yağ Oranı &amp; 30 Günlük Takip</span>
+      </button>
+      <button type="button" class="tab-btn" id="tab-studio" role="tab" aria-selected="false" aria-controls="panel-studio" data-policy="studio">
+        CyberOFA Studios (General)
+        <span>STUDIO &amp; WEBSITE PRIVACY POLICY (KVKK / GDPR)</span>
+      </button>
+    </div>
+
+    <!-- POLICY 1: FITOFA (DEFAULT FOR GOOGLE PLAY BOT COMPATIBILITY) -->
+    <article class="policy-card active" id="panel-bmi" role="tabpanel" aria-labelledby="tab-bmi">
+      <span class="badge">GOOGLE PLAY STORE VERIFIED POLICY</span>
+      <h1>Privacy Policy for FitOFA (Body Metric, BMI &amp; Calorie Tracker)</h1>
+      <div class="meta">Last Updated: December 2026 &nbsp;|&nbsp; Package ID: com.aistudio.bmicalculator.vkendex</div>
+
+      <p>
+        <strong>CyberOFA Studios</strong> (“we”, “our”, or “us”) respects your privacy. This Privacy Policy explains how our mobile application <strong>FitOFA (formerly VKİ &amp; Yağ Oranı Hesaplayıcı / Body Metric &amp; BMI Calculator)</strong> handles user data.
+      </p>
+
+      <h2>1. Information Processed Locally on Your Device</h2>
+      <p>
+        FitOFA supports <strong>Multi-Profile management (up to 4 independent local profiles)</strong>, <strong>Detailed &amp; Simple measurement modes</strong>, Body Mass Index (BMI), US Navy tape-measurement body fat percentage, Katch-McArdle Basal Metabolic Rate (BMR), MET-based exercise energy expenditure, a <strong>7-day calorie &amp; theoretical fat change log</strong>, and a <strong>30-day weight progress chart</strong>. To perform these features, the app processes the following user-entered inputs locally:
+      </p>
+      <ul>
+        <li><strong>Local Profile Labels (Up to 4 Profiles):</strong> Custom profile names/labels and per-profile settings created by the user on the device.</li>
+        <li><strong>Physical &amp; Measurement Metrics:</strong> Height, weight, age, gender, and optional US Navy tape measurements (neck, waist, and hip circumference) entered in Detailed or Simple mode.</li>
+        <li><strong>Activity &amp; History Logs:</strong> Daily calorie intake, step count, workout durations (MET calculations), 7-day calorie balance &amp; theoretical fat change entries, and 30-day weight history records.</li>
+      </ul>
+
+      <h2>2. 100% On-Device Processing &amp; Storage (Zero Cloud Sync)</h2>
+      <ul>
+        <li><strong>Local Execution Only:</strong> All biometric calculations, multi-profile switching, 7-day calorie logs, and 30-day weight charts are executed and stored 100% locally on your device.</li>
+        <li><strong>No External Servers or Cloud Sync:</strong> We do not collect, transmit, sync, or back up your profiles, biometric inputs, or health history to external servers, cloud storage, or third-party databases.</li>
+        <li><strong>User Deletion Controls &amp; Retention:</strong> Your profiles and history remain exclusively in the app’s private local storage on your device. You can permanently delete any individual profile or record directly inside the app, clear application storage in Android settings, or uninstall FitOFA to erase all stored data immediately.</li>
+      </ul>
+
+      <h2>3. Third-Party Services, Analytics &amp; Advertising</h2>
+      <p>
+        FitOFA does not integrate third-party analytics, behavioral tracking, profiling, or advertising SDKs. We do not sell, rent, share, or trade your personal or health information with third parties.
+      </p>
+
+      <h2>4. Device Permissions</h2>
+      <p>
+        FitOFA does not request sensitive hardware permissions such as camera, microphone, GPS location, contacts, or external photo gallery access.
+      </p>
+
+      <h2>5. KVKK (Law No. 6698) &amp; GDPR Data Protection Notice</h2>
+      <p>
+        Because FitOFA processes and stores all user profile, measurement, 7-day calorie, and 30-day weight data exclusively on your device without server transmission, CyberOFA Studios never receives or accesses your biometric or health data. For any inquiries or requests under Turkish Law No. 6698 (KVKK) or the EU GDPR, please contact us using the details in Section 9.
+      </p>
+
+      <h2>6. Medical Disclaimer</h2>
+      <p>
+        FitOFA is provided strictly for general informational, fitness tracking, and personal awareness purposes. All BMI, body fat, BMR, calorie balance, and theoretical fat change outputs do not constitute medical diagnosis, treatment, or professional medical/dietitian advice.
+      </p>
+
+      <h2>7. Children’s Privacy</h2>
+      <p>
+        Our application does not knowingly collect personally identifiable information from children under the age of 13.
+      </p>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy periodically to reflect new app capabilities or regulatory updates. Any revisions will be posted on this page with an updated revision date.
+      </p>
+
+      <h2>9. Data Controller &amp; Contact Us</h2>
+      <ul>
+        <li><strong>Data Controller / Studio:</strong> CyberOFA Studios (Ahmet Ozan OKUDAN &amp; Ömer Faruk ALANYALI)</li>
+        <li><strong>Contact Email:</strong> <a href="mailto:cyberofastudios@gmail.com" style="color: var(--accent-volt);">cyberofastudios@gmail.com</a></li>
+      </ul>
+    </article>
+
+    <!-- POLICY 2: GENERAL STUDIO PRIVACY POLICY -->
+    <article class="policy-card" id="panel-studio" role="tabpanel" aria-labelledby="tab-studio">
+      <span class="badge">GENERAL STUDIO &amp; WEB POLICY</span>
+      <h1>CyberOFA Studios — General &amp; Website Privacy Policy</h1>
+      <div class="meta">Last Updated: December 2026 &nbsp;|&nbsp; Scope: cyberofastudios.github.io &amp; Studio Operations</div>
+
+      <p>
+        <strong>CyberOFA Studios</strong> builds privacy-first mobile utilities. This policy explains our data practices for our official website (<code>cyberofastudios.github.io</code>) and studio support communications under <strong>Turkish Law No. 6698 on the Protection of Personal Data (KVKK)</strong> and the <strong>EU General Data Protection Regulation (GDPR)</strong>.
+      </p>
+
+      <h2>1. Zero Cookies &amp; Zero Browser Storage</h2>
+      <p>
+        Our website uses <strong>zero cookies</strong>, <strong>zero <code>localStorage</code></strong>, <strong>zero <code>sessionStorage</code></strong>, <strong>zero <code>IndexedDB</code></strong>, and <strong>zero third-party analytics, behavioral tracking, or advertising scripts</strong>. Because no tracking cookies or client-side storage technologies are placed on your device, no cookie consent banner is required under KVKK, GDPR, or the ePrivacy Directive.
+      </p>
+
+      <h2>2. Third-Party Infrastructure &amp; Technical Server Logs</h2>
+      <p>
+        Although CyberOFA Studios does not directly collect visitor analytics on this static site, loading the website involves two standard third-party infrastructure services that receive technical network metadata from your browser:
+      </p>
+      <ul>
+        <li><strong>GitHub Pages Hosting (GitHub, Inc.):</strong> This website is hosted statically on GitHub Pages. When you visit our pages, GitHub’s servers automatically process technical connection logs (such as your IP address, request timestamp, requested URL, and browser user-agent) as necessary for secure content delivery and abuse prevention, subject to GitHub’s Privacy Statement.</li>
+        <li><strong>Google Fonts (Google LLC):</strong> To display typography consistently, our pages load webfont stylesheets and font files from <code>fonts.googleapis.com</code> and <code>fonts.gstatic.com</code>. When your browser requests these fonts, your IP address and standard HTTP request headers are transmitted to Google LLC, subject to Google’s Privacy Policy.</li>
+      </ul>
+
+      <h2>3. Application-Specific Policies</h2>
+      <p>
+        Every mobile application published by CyberOFA Studios on Google Play has its own dedicated Privacy Policy tab on this page (accessible directly via <code>?app=bmi</code> or future app identifiers).
+      </p>
+
+      <h2>4. Direct Support Communications</h2>
+      <p>
+        When you contact us directly via <a href="mailto:cyberofastudios@gmail.com" style="color: var(--accent-volt);">cyberofastudios@gmail.com</a>, your email address and message content are processed solely to respond to your inquiry, support request, or collaboration proposal, and are never sold or shared with third parties.
+      </p>
+
+      <h2>5. Data Controller &amp; Your KVKK (6698) / GDPR Rights</h2>
+      <ul>
+        <li><strong>Data Controller (Veri Sorumlusu):</strong> CyberOFA Studios — Ahmet Ozan OKUDAN &amp; Ömer Faruk ALANYALI (<a href="mailto:cyberofastudios@gmail.com" style="color: var(--accent-volt);">cyberofastudios@gmail.com</a>).</li>
+        <li><strong>Your Rights:</strong> Under <strong>KVKK Article 11</strong> and <strong>GDPR Articles 15–21</strong>, you have the right to learn whether your personal data is processed, request access to your data, request rectification or erasure, object to or restrict processing, and lodge a complaint with the competent supervisory authority (Kişisel Verileri Koruma Kurumu / EU Data Protection Authority). You may exercise these rights at any time by emailing <a href="mailto:cyberofastudios@gmail.com" style="color: var(--accent-volt);">cyberofastudios@gmail.com</a>.</li>
+      </ul>
+    </article>
+  </div>
+
+  <script src="policy.js" defer></script>
+</body>
+</html>
